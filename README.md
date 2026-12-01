@@ -12,7 +12,7 @@ hermes plugins install https://github.com/specstream/hermes-web-specstream
 hermes config set web.backend specstream
 ```
 
-Hermes asks for `SPECSTREAM_API_KEY`. Create a key at https://specstream.ai/workspace (new accounts get $10 of credit, no card). You can also set `web.search_backend` or `web.extract_backend` to `specstream` on its own.
+Hermes asks for `SPECSTREAM_API_KEY`. Create a key at https://specstream.ai/workspace (new accounts get $2 of credit, no card). You can also set `web.search_backend` or `web.extract_backend` to `specstream` on its own.
 
 ## What it sends
 

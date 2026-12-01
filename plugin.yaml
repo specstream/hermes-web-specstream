@@ -11,6 +11,6 @@ provides_tools: []
 provides_hooks: []
 requires_env:
   - name: SPECSTREAM_API_KEY
-    description: "SpecStream API key (new accounts get $10 of credit, no card; search is $5 per 1,000, extract $0.80 per 1,000 pages)"
+    description: "SpecStream API key (new accounts get $2 of credit, no card; search is $5 per 1,000, extract $0.80 per 1,000 pages)"
     url: "https://specstream.ai/workspace"
     secret: true
